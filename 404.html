@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting to varifocal.github.io</title>
+    <script>
+      (function () {
+        var next = location.pathname.replace(/^\/varifocal(?=\/|$)/i, '') || '/';
+        location.replace('https://varifocal.github.io' + next + location.search + location.hash);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://varifocal.github.io/" />
+    </noscript>
+  </head>
+  <body>
+    <p>Redirecting to <a id="dest" href="https://varifocal.github.io/">https://varifocal.github.io/</a>...</p>
+    <script>
+      var next = location.pathname.replace(/^\/varifocal(?=\/|$)/i, '') || '/';
+      var target = 'https://varifocal.github.io' + next + location.search + location.hash;
+      var a = document.getElementById('dest');
+      if (a) { a.href = target; a.textContent = target; }
+    </script>
+  </body>
+</html>
